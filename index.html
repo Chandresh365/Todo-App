@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Advanced Portfolio</title>
+
+<meta name="description" content="Advanced Responsive Portfolio">
+<meta name="keywords" content="Portfolio, CSS Grid, Flexbox, Responsive">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Chandresh</div>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <button class="theme-btn" onclick="toggleTheme()">
+        Theme
+    </button>
+</header>
+
+<section id="home" class="hero">
+
+    <div class="hero-left">
+        <h1>Building Modern Web Experiences</h1>
+
+        <p>
+            Information Technology student passionate about
+            responsive web design, Java programming,
+            and software development.
+        </p>
+
+        <a href="#projects" class="btn">
+            Explore Work
+        </a>
+    </div>
+
+    <div class="hero-right">
+        <div class="profile-card">
+            <h2>Chandresh Kosaraju</h2>
+            <p>Full Stack Developer</p>
+        </div>
+    </div>
+
+</section>
+
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <div class="about-grid">
+
+        <div class="info-box">
+            <h3>Education</h3>
+            <p>
+                B.Tech Information Technology
+                at Siddhartha Engineering College.
+            </p>
+        </div>
+        <div class="info-box">
+            <h3>Skills</h3>
+            <p>
+                HTML, CSS, JavaScript,
+                Java, SQL, python.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2>Featured Projects</h2>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+
+            <h3>Portfolio Website</h3>
+
+            <p>
+                Responsive portfolio using HTML5,
+                CSS Grid and Flexbox.
+            </p>
+
+            <a href="https://github.com/Chandresh365/portfolio-website.git" target="_blank">
+                View Project
+            </a>
+
+        </div>
+
+        <div class="project-card">
+
+            <h3>AI resume analyzer</h3>
+
+            <p>
+                AI-powered resume analysis tool
+                for automated screening.
+            </p>
+
+            <a href="https://github.com/Chandresh365/ai_resume_analyser.git" target="_blank">
+                View Project
+            </a>
+
+        </div>
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form>
+
+        <input type="text"
+               placeholder="Full Name"
+               required>
+
+        <input type="email"
+               placeholder="Email Address"
+               required>
+
+        <textarea rows="5"
+                  placeholder="Your Message"></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>© 2026 Chandresh Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
